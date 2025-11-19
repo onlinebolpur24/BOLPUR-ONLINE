@@ -1,0 +1,7 @@
+{
+  "name": "BOLPUR ONLINE",
+  "description": "A smart AI chatbot powered by Gemini 3 Pro Preview, featuring real-time streaming responses and a modern conversational interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
